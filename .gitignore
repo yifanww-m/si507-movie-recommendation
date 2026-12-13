@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MovieLens is fetched from GroupLens during setup.
+/data/
